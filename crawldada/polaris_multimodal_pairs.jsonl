@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T13:39:03-05:00","idx":25,"node":"Polaris","stage":"1-foundational","domain":"multimodal_pairs","pass":1,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:33-05:00","idx":25,"node":"Polaris","stage":"1-foundational","domain":"multimodal_pairs","pass":2,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:03-05:00","idx":25,"node":"Polaris","stage":"1-foundational","domain":"multimodal_pairs","pass":3,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:33-05:00","idx":25,"node":"Polaris","stage":"1-foundational","domain":"multimodal_pairs","pass":4,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:41:03-05:00","idx":25,"node":"Polaris","stage":"1-foundational","domain":"multimodal_pairs","pass":5,"max_passes":50,"status":"relay_ready"}

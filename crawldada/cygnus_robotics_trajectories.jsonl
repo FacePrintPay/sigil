@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T13:38:58-05:00","idx":20,"node":"Cygnus","stage":"5-embodied","domain":"robotics_trajectories","pass":1,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:28-05:00","idx":20,"node":"Cygnus","stage":"5-embodied","domain":"robotics_trajectories","pass":2,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:58-05:00","idx":20,"node":"Cygnus","stage":"5-embodied","domain":"robotics_trajectories","pass":3,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:28-05:00","idx":20,"node":"Cygnus","stage":"5-embodied","domain":"robotics_trajectories","pass":4,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:58-05:00","idx":20,"node":"Cygnus","stage":"5-embodied","domain":"robotics_trajectories","pass":5,"max_passes":50,"status":"relay_ready"}

@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T13:38:54-05:00","idx":17,"node":"Rigel","stage":"4-alignment","domain":"preference_scores","pass":1,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:25-05:00","idx":17,"node":"Rigel","stage":"4-alignment","domain":"preference_scores","pass":2,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:55-05:00","idx":17,"node":"Rigel","stage":"4-alignment","domain":"preference_scores","pass":3,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:25-05:00","idx":17,"node":"Rigel","stage":"4-alignment","domain":"preference_scores","pass":4,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:55-05:00","idx":17,"node":"Rigel","stage":"4-alignment","domain":"preference_scores","pass":5,"max_passes":50,"status":"relay_ready"}

@@ -1,0 +1,5 @@
+{"ts":"2026-11-29T13:38:59-05:00","idx":21,"node":"Hydra","stage":"5-embodied","domain":"egocentric_video","pass":1,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:29-05:00","idx":21,"node":"Hydra","stage":"5-embodied","domain":"egocentric_video","pass":2,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:39:59-05:00","idx":21,"node":"Hydra","stage":"5-embodied","domain":"egocentric_video","pass":3,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:29-05:00","idx":21,"node":"Hydra","stage":"5-embodied","domain":"egocentric_video","pass":4,"max_passes":50,"status":"relay_ready"}
+{"ts":"2026-11-29T13:40:59-05:00","idx":21,"node":"Hydra","stage":"5-embodied","domain":"egocentric_video","pass":5,"max_passes":50,"status":"relay_ready"}
